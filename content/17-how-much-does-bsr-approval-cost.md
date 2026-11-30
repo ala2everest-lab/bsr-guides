@@ -70,7 +70,7 @@ When people ask "how much does BSR approval cost?", they usually mean the whole 
 
 ## Will the charges change?
 
-The charging scheme is reviewed every year, and BSR published a new scheme for each of the last two financial years. The government has also said it intends to take most work inside flats out of Category A, which would mean lighter applications. That change has not been made in law yet, so plan on the current rules and check the charging scheme in force when you apply.
+The charging scheme runs by financial year: BSR published separate schemes for 2025–26 and 2026–27, and a new one may apply from April 2027. The government has also said it intends to take most work inside flats out of Category A, which would mean lighter applications. That change has not been made in law yet, so plan on the current rules and check the charging scheme in force when you apply.
 
 If you are not sure whether your project needs BSR approval at all, the [BSR screener](https://bsrhrb.com) gives you a first view in a few minutes.
 
