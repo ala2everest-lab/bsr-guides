@@ -1,4 +1,4 @@
-order: 17
+order: 18
 slug: buying-a-flat-to-renovate-high-rise-checks
 h1: Buying a flat in a high-rise block to renovate: what to check first
 title: Buying a High-Rise Flat to Renovate: BSR Checks
