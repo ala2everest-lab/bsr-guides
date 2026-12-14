@@ -2,7 +2,7 @@ order: 20
 slug: why-bsr-rejects-flat-works-applications
 h1: Why BSR rejects applications for flat works, and how to avoid it
 title: Why BSR Rejects Flat Works Applications (and Fixes)
-description: Most BSR rejections for flat works come down to missing detail, the wrong category or the wrong documents. What BSR looks for and how to get it right first time.
+description: Most BSR rejections for flat works come down to missing detail, the wrong category or the wrong documents. What BSR looks for and how to get it right.
 published: 2026-12-14
 reviewed: 2026-12-14
 reviewed_human: 14 December 2026
