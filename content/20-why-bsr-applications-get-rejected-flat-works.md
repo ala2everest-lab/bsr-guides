@@ -2,7 +2,7 @@ order: 20
 slug: why-bsr-applications-get-rejected-flat-works
 h1: Why BSR applications for flat works get rejected, and how to avoid it
 title: Why BSR Applications for Flat Works Get Rejected
-description: Most BSR refurbishment applications are approved, but rejections cost months. The reasons BSR gives for rejecting work to existing buildings, and how to avoid them.
+description: Most BSR refurbishment applications are approved, but a rejection costs months. Why BSR rejects work to existing buildings, and how to avoid it.
 published: 2026-12-14
 reviewed: 2026-12-14
 reviewed_human: 14 December 2026
